@@ -1,11 +1,11 @@
 {
-  "version": "db24a20f1801",
+  "version": "e5797a76b339",
   "assets": [
     "./",
     "./index.html",
     "./manifest.webmanifest",
     "./icon.svg",
-    "./assets/index-51ZnYnw-.js",
+    "./assets/index-D9haavZn.js",
     "./assets/qrDecoder.worker-BuXHzfOz.js",
     "./assets/qrSpike.worker-DE4sZdWZ.js",
     "./assets/transfer_wasm_bg-Bl29186B.wasm",
