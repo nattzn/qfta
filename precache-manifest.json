@@ -1,0 +1,14 @@
+{
+  "version": "0f44850b3359",
+  "assets": [
+    "./",
+    "./index.html",
+    "./manifest.webmanifest",
+    "./icon.svg",
+    "./assets/index-axzh_vAs.js",
+    "./assets/qrDecoder.worker-BuXHzfOz.js",
+    "./assets/qrSpike.worker-DE4sZdWZ.js",
+    "./assets/transfer_wasm_bg-Bl29186B.wasm",
+    "./assets/zxing_reader-DphUacma.wasm"
+  ]
+}

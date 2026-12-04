@@ -1,0 +1,20 @@
+{
+  "name": "QRファイル転送",
+  "short_name": "QR転送",
+  "description": "連続表示QRコードとRaptorQを用いたオフライン・WebRTC対応ファイル転送アプリ",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#18181b",
+  "background_color": "#ffffff",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
